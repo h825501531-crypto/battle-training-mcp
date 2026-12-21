@@ -1,0 +1,1 @@
+{"mcpServers":{"battle-training":{"args":["/absolute/path/to/battle-training-mcp/src/mcp.js"],"command":"node"}}}
